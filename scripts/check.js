@@ -19,3 +19,4 @@ if (fs.readFileSync(file, "utf8").trim().length === 0) {
 }
 
 console.log("PASS  notes.md is present and has content.");
+console.log("That's the everyday win - instead of parsing a diff yourself, you get a plain-language summary and a second pair of eyes on stray changes.");
